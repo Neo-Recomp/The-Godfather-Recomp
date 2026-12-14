@@ -1,0 +1,3 @@
+# F10 experimental. Remova a linha para desativar.
+PS2_GODFATHER_CUTSCENE_PREVIEW=1
+PS2_GPU_BACKEND=vulkan
