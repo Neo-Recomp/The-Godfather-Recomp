@@ -1,0 +1,3 @@
+# Experimental F10 shortcut. Remove the next line to disable it.
+PS2_GODFATHER_CUTSCENE_PREVIEW=1
+PS2_GPU_BACKEND=vulkan

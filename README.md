@@ -1,19 +1,19 @@
-# The Godfather — recompilação para Windows
+# The Godfather Recomp for Windows
 
-Projeto experimental para a edição **The Godfather: The Game (USA) (Limited Edition), PS2, SLUS-21406**. A recompilação usa a própria ISO do jogador. O runtime vem de [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp), que mantém sua licença MIT na subpasta.
+An experimental recompilation of **The Godfather: The Game (USA) (Limited Edition)** for PS2, serial **SLUS-21406**. Build it from your own ISO. The runtime is based on [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp), whose MIT license is included in its directory.
 
-## Compilar e jogar no Windows 11
+## Build and play on Windows 11
 
-1. Extraia esta pasta em um caminho curto, como `C:\RecompGodfather`.
-2. Abra `ps2-native-recomp\Start.cmd`, escolha **Add a game** e selecione a ISO da edição indicada acima.
-3. Clique em **Build**. O programa instala as ferramentas de compilação na própria pasta. Depois use **Play**.
-4. Para testar o mapa de teclado e o F10, com o jogo fechado, copie `perfil\keys.ini` e `perfil\switches.txt` para a pasta do jogo em `ps2-native-recomp\games\<nome>`. Se esses arquivos já existirem, guarde uma cópia antes de substituir.
+1. Extract this repository to a short path such as `C:\RecompGodfather`.
+2. Open `ps2-native-recomp\Start.cmd`, choose **Add a game**, and select the ISO listed above.
+3. Select **Build** to install the build tools and compile the game locally. Afterward, select **Play**.
+4. To use the project’s keyboard layout and experimental F10 shortcut, close the game and copy `profile\keys.ini` and `profile\switches.txt` to `ps2-native-recomp\games\<name>`. Back up any existing files before replacing them.
 
-O [guia de teste](TESTE.md) descreve as verificações da alpha.
+See the [alpha testing guide](TESTING.md) for what to test and how to report issues.
 
-## Conteúdo
+## Repository layout
 
-- `ps2-native-recomp/` contém o runtime, o recompilador e a ferramenta de build.
-- `perfil/` contém o mapa de controles, a configuração experimental e o patch opcional de 60 FPS.
+- `ps2-native-recomp/` contains the runtime, recompiler, and build tools.
+- `profile/` contains the keyboard configuration, experimental settings, and optional 60 FPS patch.
 
-Este pacote contém código-fonte. O executável do jogo é gerado durante a compilação na máquina do jogador.
+The executable is built locally from the player’s own disc image.
